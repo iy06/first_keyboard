@@ -138,7 +138,7 @@
 	(footprint "kbd_Parts:TRRS_MJ-4PP-9"
 		(layer "F.Cu")
 		(uuid "01124c75-e0ce-4e5b-8529-f1a39327c295")
-		(at 140 149)
+		(at 111 33)
 		(property "Reference" "J1"
 			(at -2.85 -1.05 0)
 			(layer "F.Fab")
@@ -4447,7 +4447,7 @@
 	(footprint "kbd_Parts:Diode_TH_SMD"
 		(layer "F.Cu")
 		(uuid "4258a9a5-5ff6-4e91-a604-8b468fdc1b80")
-		(at 111 34 90)
+		(at 111 42 90)
 		(descr "Resitance 3 pas")
 		(tags "R")
 		(property "Reference" "D21"
@@ -8931,7 +8931,7 @@
 			)
 		)
 		(fp_text user "DOut"
-			(at 15.88625 -2.2785 0)
+			(at -13.11375 -117.2785 0)
 			(layer "B.SilkS")
 			(uuid "42c7cdb5-a475-4062-9619-6e8392ca118e")
 			(effects
@@ -8943,7 +8943,7 @@
 			)
 		)
 		(fp_text user "VCC"
-			(at 15.67625 -0.7785 0)
+			(at -13.32375 -115.7785 0)
 			(layer "B.SilkS")
 			(uuid "4bf66b02-9f47-43b4-a0ad-6022bc675317")
 			(effects
@@ -15740,7 +15740,7 @@
 			)
 		)
 		(fp_text user "DOut"
-			(at 15.88625 -2.2785 0)
+			(at -13.11375 -117.2785 0)
 			(layer "B.SilkS")
 			(uuid "6bef2ee9-5e02-4e19-8cd9-da33517dbfbd")
 			(effects
@@ -15752,7 +15752,7 @@
 			)
 		)
 		(fp_text user "VCC"
-			(at 15.67625 -0.7785 0)
+			(at -13.32375 -115.7785 0)
 			(layer "B.SilkS")
 			(uuid "d03fb602-d390-4369-8ca6-d88d7d2094b9")
 			(effects
@@ -19885,7 +19885,7 @@
 			)
 		)
 		(fp_text user "VCC"
-			(at 15.67625 -0.7785 0)
+			(at -13.32375 -115.7785 0)
 			(layer "B.SilkS")
 			(uuid "57ff559f-507e-4510-96ef-795c4f873f0b")
 			(effects
@@ -19897,7 +19897,7 @@
 			)
 		)
 		(fp_text user "DOut"
-			(at 15.88625 -2.2785 0)
+			(at -13.11375 -117.2785 0)
 			(layer "B.SilkS")
 			(uuid "7e6dd03a-4409-4954-860c-1ee82663794d")
 			(effects
